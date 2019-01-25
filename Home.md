@@ -1,0 +1,1 @@
+This is the first wiki entry for the main curriculum in Gamma.
